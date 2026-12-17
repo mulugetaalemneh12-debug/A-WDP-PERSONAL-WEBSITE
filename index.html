@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>personal website</title>
+  <meta name="description" content="Personal website of Alex Morgan, a software engineer who writes about building things for the web.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+ 
+  <header class="site-header">
+    <nav class="wrap nav">
+      <a class="logo" href="#home">
+       <img src="resources/muller.jpg" alt="" width="36" height="36">
+
+        <span>MULUGETA ALEMNEH</span>
+      </a>
+
+      
+      <button type="button" id="theme-toggle" class="theme-button" aria-label="Switch to dark mode" hidden>Dark</button>
+
+     
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-button">Menu</label>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#writing">journey</a></li>
+        <li><a href="#now">Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+   
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I'm Muller.</h1>
+          <p class="lead">
+            I'm a software engineer who builds things for the web and writes about what I learn.
+            This is my corner of the internet.
+          </p>
+          <p>
+            <a class="button primary" href="#writing">Read my journey</a>
+            <a class="button" href="#contact">Get in touch</a>
+          </p>
+
+        
+          <ul class="social">
+            <li><a href="https://www.instagram.com/muleerr_?knvt=em9odjA2anF5OTh0"><img src="resources/Instagram_logo_2016.svg.png" alt="" width="24" height="24"> Instagram</a></li>
+            <li><a href="https://github.com/mulugetaalemneh12-debug"><img src="resources/images.png" alt="" width="24" height="24"> GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/mulugeta-alemneh-8a1397327?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="resources/LinkedIn_icon.svg.png" alt="" width="24" height="24"> LinkedIn</a></li>
+          </ul>
+        </div>
+
+
+       
+        <div class="photo"><img class="photo" src="resources/muller.jpg" alt="Photo of Alex Morgan"></div>
+      </div>
+
+    </section>
+   
+    <section class="section alt" id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <div class="two-columns">
+          <div>
+            <p>
+              
+
+       Hello! I'm a passionate Software Engineering student with a strong interest in technology and programming. 
+      I enjoy building innovative digital solutions, solving problems, and turning creative ideas into reality.
+      I'm always eager to learn new technologies, improve my skills, and explore new possibilities in software development.
+      My interests include web development, software design, and creating user-friendly applications.
+      I believe in continuous learning, creativity, and collaboration, and my goal is to become a skilled software engineer and build impactful solutions that make a difference.
+            </p>
+            <p>
+              When I'm not at a keyboard you'll find me on a trail, in a kitchen, or in a bookshop
+              with far too many unread books in my bag.
+            </p>
+          </div>
+          <div>
+            <h3>Things I like</h3>
+            <ul class="tags">
+              <li>Web development</li>
+              <li>Open source</li>
+              <li>Hiking</li>
+              <li>Cooking</li>
+              <li>Reading</li>
+              <li>Photography</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section" id="writing">
+      <div class="wrap">
+        <h2>My Developer Journey</h2>
+        <p class="intro">Notes on code, tools, and things I'm figuring out.</p>
+
+        <div class="cards">
+          <article class="card">
+            <p class="date">DEVELOPMENT</p>
+            <h3><a href="#">My journey into programming</a></h3>
+            <p>
+           How I started coding and what inspired me to become a software engineer.</p>
+          </article>
+          <article class="card">
+            <p class="date">EXPERIENCE</p>
+            <h3><a href="#">Things I've learned so far</a></h3>
+            <p>
+           Lessons, challenges, and experiences that have helped me grow.</p>
+          </article>
+          <article class="card">
+            <p class="date">FUTURE</p>
+            <h3><a href="#"> Where I'm heading next</a></h3>
+            <p>My ambitions, future plans, and goals in the tech industry.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOW ============ -->
+    <section class="section alt" id="now">
+      <div class="wrap">
+        <h2>What I'm up to now</h2>
+        <div class="cards four">
+          <div class="card">
+            <h3>Working on</h3>
+            <p>Building New Projects</p>
+          </div>
+          <div class="card">
+            <h3>Reading</h3>
+            <p>Exploring New Ideas</p>
+          </div>
+          <div class="card">
+            <h3>Learning</h3>
+            <p>Gaining New Knowledge</p>
+          </div>
+          <div class="card">
+            <h3>Training for</h3>
+            <p>Developing New Skills</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ 
+    <section class="section" id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <div class="two-columns">
+
+          
+          <form id="contact-form" action="send-message.php" method="post">
+            
+            <div class="trap" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="button primary">Send message</button>
+            <p id="form-status" class="form-status" role="status"></p>
+          </form>
+
+          <div>
+            <p>Prefer to write directly? I reply within two days.</p>
+            <ul class="contact-links">
+              <li><a href="mulugetaalemneh12@gmail.com"><img src="resources/email.png" alt="" width="32" height="32">mulugetaalemneh12@gmail.com</a></li>
+              <li><a href="https://www.instagram.com/muleerr_?knvt=em9odjA2anF5OTh0"><img src="resources/Instagram_logo_2016.svg.png" alt="" width="32" height="32"> Instagram</a></li>
+              <li><a href="https://github.com/mulugetaalemneh12-debug"><img src="resources/images.png" alt="" width="32" height="32"> GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/mulugeta-alemneh-8a1397327?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="resources/LinkedIn_icon.svg.png" alt="" width="32" height="32"> LinkedIn</a></li>
+            </ul>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> mulugeta alemneh</p>
+      <ul class="footer-links">
+        <li><a href="https://instagram.com/your-username">Instagram</a></li>
+        <li><a href="https://github.com/mulugetaalemneh12-debug">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mulugeta-alemneh-8a1397327?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
